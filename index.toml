@@ -200,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/droid-drifter.jar"
-hash = "f6f230e8c3cd8cbc8bd20fb0d3fb3e5c4e5acc74c571df7931d1252f6ae298fd"
+hash = "4326ea01191e1ce7a1004b157a852e3d4bdee01379c62133e1baf976d218bc3e"
 
 [[files]]
 file = "mods/explorers-compass.pw.toml"
