@@ -1,12 +1,12 @@
 name = "Spirefall"
 author = "StoverTech"
-version = "0.24.0"
+version = "0.25.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b274b7503a8c4708ca93d974775f53f28c05936cce6e80183395fa4c26bf6ffa"
+hash = "ceeb698c7b39ef6d00e368d503d4afef305fe73aadf6945ba8c1a0afeeaca49b"
 
 [versions]
 minecraft = "1.21.1"
